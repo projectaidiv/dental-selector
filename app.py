@@ -38,9 +38,10 @@ st.markdown(
 @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap');
 html, body, .stApp, .stMarkdown, button, label, p, h1, h2, h3, h4, li, span, div {{ font-family: 'IBM Plex Sans Arabic', 'Segoe UI', sans-serif; }}
 [data-testid="stSidebar"], [data-testid="collapsedControl"], footer, #MainMenu {{ display: none !important; }}
-.block-container {{ max-width: 1180px; padding-top: 1.2rem; {rtl} }}
+[data-testid="stHeader"] {{ background: transparent; height: 2.6rem; }}
+.block-container {{ max-width: 1180px; padding-top: 4.2rem !important; {rtl} }}
 [data-testid="stSlider"] {{ direction: ltr; }}
-.topbar {{ display:flex; align-items:center; justify-content:space-between; gap:1rem; padding:.2rem 0 1rem; }}
+.topbar {{ display:flex; align-items:center; justify-content:space-between; gap:1rem; padding:.2rem 0 .6rem; }}
 .brand {{ display:flex; align-items:center; gap:.7rem; }}
 .brand .logo {{ width:46px; height:46px; border-radius:14px; background:#0E8F8A; display:flex; align-items:center; justify-content:center; font-size:1.6rem; }}
 .brand .name {{ font-size:1.5rem; font-weight:700; color:#0B5F63; line-height:1.1; }}
